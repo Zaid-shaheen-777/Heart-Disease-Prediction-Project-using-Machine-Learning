@@ -147,6 +147,3 @@ The app has four tabs:
 - Expand the dataset (this one is small at 347 rows post-cleaning) or add
   calibration if using predicted probabilities for triage.
 
-## License
-
-Add a license of your choice (e.g. MIT) before publishing.
